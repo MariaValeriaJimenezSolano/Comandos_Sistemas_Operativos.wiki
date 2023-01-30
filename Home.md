@@ -6,14 +6,14 @@ Bitácora de comandos para la clase de Sistemas Operativos
 
 | **Comando**      | Descripción                                   | Ejemplo de uso |
 |     :---:        |    :---:                                      |       :---:    |
-| sudo apt update  | Da permisos de administrador                  | v              | 
-| sudo apt upgrade | Actualizaciones de seguridad de Ubuntu (es el equivalente a Windows updates) | Para actualizar el sistema de Linux, incluyendo los paquetes de seguridad | 
+| sudo apt upgrade | Actualizaciones de seguridad de Ubuntu (es el equivalente a Windows updates) | Actualizar paquetes a la nueva versión | 
+| sudo apt update  | Actualizaciones de sistema | Actualiza la caché de los paquetes (para saber qué versiones de paquetes se pueden instalar o actualizar) | 
 | sudo apt install | Permite instalar una aplicación en el sistema | sudo apt install obs-studio C: instala el programa de OBS Studio para grabar videos y streamings en la pc | 
 | sudo ap          | Hace un display de las posibles opciones de comandos | Si no se recuerda el comando que se desea ejecutar | 
 | clear            | Limpia la pantalla de todos los comandos que se han ejecutado anteriormente | Se puede usar en el caso de necesitar más espacio para seguir navegando en la terminal | 
 | Ctrl + C         | Cancela el comando que se está corriendo en ese momento | Si se corrió un proceso no deseado | 
 | sudo apt search  | Buscar un paquete del repositorio de Ubuntu   | sudo apt search neofetch: busca este paquete en específico | 
-| sudo rm -RF      | Borra archivos                                | v               | 
+| sudo rm          | Borra ficheros sin argumentos, es decir, que estén vacíos | Liberar espacio eiminando ficheros sin información | 
 | ls               | Muestra el contenido de las carpetas (requiere de instalación antes de correrlo) | ls -Personal: muestra los archivos y carpetas dentro del folder de Personal | 
 | top              | Muestra una lista de procesos en tiempo real  | Si se desean consultar absolutamente todos los procesos de la computadora, mostrando características como qué tanta memoria ocupan, entre otras |
 | htop             | Misma funcionalidad que top, solamente que con una interfaz más agradable al usuario (requiere de instalación antes de correrlo)               | Mismo ejemplo que top, consultar procesos |
