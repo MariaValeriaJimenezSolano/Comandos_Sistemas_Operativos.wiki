@@ -8,7 +8,7 @@ Bitácora de comandos para la clase de Sistemas Operativos
 |     :---:        |    :---:                                      |       :---:    |
 | sudo apt update  | Da permisos de administrador                  | v              | 
 | sudo apt upgrade | Actualizaciones de seguridad de Ubuntu (es el equivalente a Windows updates) | Para actualizar el sistema de Linux, incluyendo los paquetes de seguridad | 
-| sudo apt install | Permite instalar una aplicación en el sistema | sudo apt install neofetch obs-studio^C: instala el programa de OBS Studio para grabar videos y streamings en la pc | 
+| sudo apt install | Permite instalar una aplicación en el sistema | sudo apt install obs-studio C: instala el programa de OBS Studio para grabar videos y streamings en la pc | 
 | sudo ap          | Hace un display de las posibles opciones de comandos | Si no se recuerda el comando que se desea ejecutar | 
 | clear            | Limpia la pantalla de todos los comandos que se han ejecutado anteriormente | Se puede usar en el caso de necesitar más espacio para seguir navegando en la terminal | 
 | Ctrl + C         | Cancela el comando que se está corriendo en ese momento | Si se corrió un proceso no deseado | 
