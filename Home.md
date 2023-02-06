@@ -25,15 +25,15 @@ Bitácora de comandos para la clase de Sistemas Operativos
 | mkdir            | Crea una carpeta                             | mkdir tmp/Sistemas: crea la carpeta Sistemas dentro de tmp | 
 | nano (nobre de archivo.formato)| Crea un editor de texto en consola (para salir del modo de edición se usa Ctrl + X) | nano informe.txt: crea un bloc de notas llamado informe |  
 | cat (nobre de archivo.formato) | Muestra el contenido de un archivo | cat informe.txt: hace un display de todos los datos que tenga este archivo |  
-| head -n 10 (ruta archivo)      | Permite ver las 10 primeras filas de un archivo | Reduce la visualización de texto de la línea de comandos |
-| Tail -n 1 (ruta archivo)       | Se utiliza para mostrar las últimas líneas de un archivo de texto | Monitorear nueva información actualizada |  
-| mv             | Mueve carpetas o archivos de ruta | Cuando se desea cambiar el lugar donde se encuentra un archivo |  
-| cp             | Copia carpetas o archivos         | Cuando se desea realizar una copia de algún archivo |  
-| History             | Ver el historial de comandos que se han usado | Si se necesita verificar algún error en un comando pasado |  
+| head -n 10 (ruta archivo)      | Permite ver las primeras 10 filas de un archivo | Reduce la visualización de texto de la línea de comandos |
+| tail -n 1 (ruta archivo)       | Se utiliza para mostrar las últimas líneas de un archivo de texto | Monitorear nueva información actualizada |  
+| mv               | Mueve carpetas o archivos de una ruta a otra | Cuando se desea cambiar el lugar donde se encuentra un archivo |  
+| cp               | Copia carpetas o archivos | Cuando se desea realizar una copia de algún archivo |  
+| history          | Ver el historial de comandos que se han usado | Si se necesita verificar algún error en un comando pasado |  
 | **Otros comandos**      | **Descripción**                                  | **Ejemplo de uso** |
 | Tomar instantánea | Guarda las configuraciones del estado de la computadora en ese preciso momento | Backup de las configuraciones del equipo             |  
 | Restaurar el estado actual | Aplica las configuraciones que se guardaron en el comando anterior | Si se realizó un cambio indeseado y es necesario devolver el equipo a su estado previo |  
-| Ctrl + shift + v | Equivalente a Ctrl + V en Windows | Pegar | 
+| Ctrl + Shift + V | Equivalente a Ctrl + V en Windows | Pegar | 
 
 
 
