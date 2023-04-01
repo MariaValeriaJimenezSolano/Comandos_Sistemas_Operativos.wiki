@@ -30,7 +30,6 @@ Bitácora de comandos para la clase de Sistemas Operativos
 | mv               | Mueve carpetas o archivos de una ruta a otra | Cuando se desea cambiar el lugar donde se encuentra un archivo |  
 | cp               | Copia carpetas o archivos | Cuando se desea realizar una copia de algún archivo |  
 | history          | Ver el historial de comandos que se han usado | Si se necesita verificar algún error en un comando pasado |
-
 | **Manjaro**      | **Descripción**                                  | **Ejemplo de uso** |
 | sudo pacman -Sy | Actualiza los paquetes disponibles del sistema operativo | Cuando se instala alguna aplicación y se desea actualizar el sistem, para asegurarse de que cargue bien        |  
 | sudo pacman -S unrar zip unzip gzip bzip2 | Se utiliza para instalar los paquetes "unrar", "zip", "unzip", "gzip" y "bzip2" | Cuando se instala y se desea descomprimir o acceder a un archivo con esas terminaciones  |  
